@@ -1,4 +1,4 @@
-DRAFT: (Opinion)
+> DRAFT: (Opinion)
 
 I have seen many coder wrote a function/method with multiple return statement. I believe this is bad because the flow of execution returned in the middle of the program. It makes things harder to debug when logic error, because we are not sure at which return point the value came from. It also implies that your program has multiple cases of condition. This makes your function/method hard to test, because you need to permutate the combination for the function. 
 
